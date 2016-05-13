@@ -1,6 +1,8 @@
 # Overall
 Currently we only have full elements for:
 * Rage
+* Baby-Lon
+* Emi
 
 # Characters
 ## Setup
@@ -21,10 +23,11 @@ We currently only have videos of these characters.
 * Alice
 * Disco
 * Yuni
+* Emi
+* Jenny
+* Baby-Lon
 
 We're missing videos for these characters.
-* Baby-Lon
-* Emi
 * Afro
 * Gus
 * I'll finish this list later.
